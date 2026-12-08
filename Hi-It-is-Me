@@ -1,0 +1,74 @@
+# Hi, I'm Venice 👋
+
+I'm studying cybersecurity in Australia and working towards a career as an **AI Security Engineer**.
+
+## Achievements
+- Ranked 9th out of 79 teams in the [competition name] Incident Response competition ([year])
+- Best Teacher of the Year, two consecutive years (AMA Computer University)
+- Best Project Proposal of the Year, BS Computer Engineering: designed and built a VIP Security Surveillance Robot
+
+## Background
+- Australian citizen based in Melbourne
+- Studied Computer Engineering (Robotics) in the Philippines
+-- Former College Instructor (IT/Engineering) in the Philippines, awarded Best Teacher of the Year two years in a row
+- Currently studying Certificate IV in Cybersecurity
+
+## Skills & Learning
+
+**Security fundamentals**
+- CIA triad, threat modelling, risk assessment
+- Common attacks and defences (phishing, malware, SQL injection, XSS)
+- Security frameworks: Essential Eight, NIST, OWASP Top 10
+
+**Networking**
+- TCP/IP, DNS, HTTP/HTTPS, firewalls, VPNs
+- Network design and simulation with Cisco Packet Tracer
+- Traffic analysis with Wireshark
+- Network scanning with Nmap
+
+**Operating systems & servers**
+- Windows and Windows Server basics (users, groups, permissions, logging)
+- Linux command line, file permissions and server basics
+- Kali Linux (introductory use)
+
+**Defensive security**
+- Intro to SIEM/XDR with Wazuh (log monitoring, alerts, endpoint visibility)
+- Incident response process
+- Vulnerability scanning and patch management
+- Identity and access management, MFA
+
+**Offensive security (ethical hacking)**
+- Penetration testing methodology
+- Practising on TryHackMe / Hack The Box
+- Tools: Kali Linux, Burp Suite, Metasploit (learning)
+
+**Programming & scripting**
+- Programming fundamentals (variables, loops, functions, logic) across multiple languages
+- Basic C++ (Arduino projects)
+- Python (learning)
+- Bash
+- Git and GitHub
+
+**AI & ML security (focus area)**
+- Machine learning fundamentals
+- LLM risks: prompt injection, jailbreaks, data leakage
+- Adversarial machine learning basics
+
+**Other strengths**
+- Taught IT and Engineering students from beginner to advanced level
+- Explaining technical concepts clearly to different audiences
+- Project planning and documentation (Project Management Plan, risk identification)
+- Built Arduino-based robots (hardware, sensors, microcontrollers)
+- Technical writing and documentation
+
+**Project management**
+- Wrote a Project Management Plan as part of Cert IV Cybersecurity (scope, timeline, risks, resources)
+
+## Currently working on
+- [A CTF, TryHackMe path, or small project]
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/venice-delos-angeles-4956b6443/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3ButzqZg00T3OzD3m7pi2nvQ%3D%3D
+
+---
+*Always learning. More projects and write -ups coming soon.*
