@@ -53,7 +53,7 @@ I'm a former college instructor turned cybersecurity student in Australia, worki
 **Programming & scripting**
 - Programming fundamentals (variables, loops, functions, logic) across multiple languages
 - Basic C++ (Arduino projects)
-- Basic Javascript (web designing)
+- Basic Javascript (web page)
 - Python (learning)
 - Bash
 - Git and GitHub
