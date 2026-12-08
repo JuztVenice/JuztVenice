@@ -10,7 +10,7 @@ I'm a former college instructor turned cybersecurity student in Australia, worki
 ## Achievements
 - Ranked 9th out of 79 teams in the AWSN Incident Response Competition (November 2026)
 - Best Teacher of the Year, two consecutive years (AMA Computer University)
-- Best Project Proposal of the Year, BS Computer Engineering: designed and built a VIP Security Surveillance Robot
+- Best Design Project of the Year, BS Computer Engineering: designed and built a VIP Security Surveillance Robot
 
 ## Background
 - Australian citizen based in Melbourne
