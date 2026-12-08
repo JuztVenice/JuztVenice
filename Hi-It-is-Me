@@ -2,6 +2,11 @@
 
 I'm a former college instructor turned cybersecurity student in Australia, working towards a career as an **AI Security Engineer**.
 
+## Work Experience
+- Outgoing Quality Controller (OQC), semiconductor/IC manufacturing, Chipbond
+- Data Analyst, Land Processing Systems (outsourcing company), Philippines: verified land titles, deeds of sale and tax declarations (transferred names, taxes, land area, ownership history)
+- College Instructor (IT/Engineering), Philippines
+
 ## Achievements
 - Ranked 9th out of 79 teams in the AWSN Incident Response Competition (November 2026)
 - Best Teacher of the Year, two consecutive years (AMA Computer University)
@@ -17,8 +22,8 @@ I'm a former college instructor turned cybersecurity student in Australia, worki
 
 **Operating systems & servers**
 - Windows Server: Active Directory (users, groups, permissions), DNS, file server
-- Linux: command line, file permissions, SSH, web server setup
-- Kali Linux (introductory use)
+- Linux: command line, file permissions, SSH, web server 
+- Kali Linux (introductory)
 - Virtual lab environments using VMware
 
 **Networking**
@@ -34,6 +39,8 @@ I'm a former college instructor turned cybersecurity student in Australia, worki
 - Identity and access management, MFA
 
 **Security fundamentals**
+- Wazuh (SIEM basics: logs and alerts)
+- Incident response (competition experience)
 - CIA triad, threat modelling, risk assessment
 - Common attacks and defences (phishing, malware, SQL injection, XSS)
 - Frameworks: Essential Eight, NIST, OWASP Top 10
@@ -57,11 +64,13 @@ I'm a former college instructor turned cybersecurity student in Australia, worki
 - Adversarial machine learning basics (learning)
 
 **Other strengths**
-- Taught IT and Engineering students from beginner to advanced level
-- Explaining technical concepts clearly to different audiences
-- Built a remote-controlled security robot (PIC microcontroller, programmed with Arduino)
-- Project planning and documentation (Project Management Plan, risk identification)
-- Technical writing
+- Teaching and explaining technical topics
+- Project planning (Project Management Plan)
+- Built a remote-controlled security robot
+
+**Currently learning**
+- AI and LLM security (prompt injection)
+- Python for security scripting
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/venice-delos-angeles-4956b6443/
